@@ -1,8 +1,9 @@
 ## V1
 
 µC Pinout:
-| Pin | Function | 
-|----|-----------| 
+
+| Pi | Function  |
+|---- | -----------| 
 | 1  | SWL       | 
 | 2  | ENCL1A    | 
 | 3  | GND       | 
